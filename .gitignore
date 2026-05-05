@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# ML / local artifacts
+cache/
+checkpoints/
+results/
+*.safetensors
+.cache/
+huggingface/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

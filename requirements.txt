@@ -1,0 +1,27 @@
+# ─── Core ─────────────────────────────────────────────────────────────────────
+torch>=2.3.0
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+
+# ─── Data ─────────────────────────────────────────────────────────────────────
+yfinance>=0.2.40
+pyarrow>=15.0.0          # parquet caching
+
+# ─── Chronos-2 (Amazon time-series foundation model) ──────────────────────────
+chronos-forecasting>=1.5.0
+transformers>=4.42.0
+accelerate>=0.30.0
+
+# ─── LoRA Fine-Tuning ─────────────────────────────────────────────────────────
+peft>=0.11.0
+
+# ─── Social / Sentiment ───────────────────────────────────────────────────────
+anthropic>=0.30.0        # Claude API for LLM signal extraction
+
+# ─── Visualisation ────────────────────────────────────────────────────────────
+matplotlib>=3.9.0
+plotly>=5.22.0
+
+# ─── Optional: Real Twitter/X API ─────────────────────────────────────────────
+# tweepy>=4.14.0          # uncomment when you have X API credentials
